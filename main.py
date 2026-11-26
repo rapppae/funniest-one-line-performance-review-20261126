@@ -1,9 +1,9 @@
 """Entry for make.fun bounty "Funniest One-Line Performance Review".
-Entry text (revised v2): Performance review: consistently exceeds expectations at delegating everything, including this review, to me.
+Entry text (revised v2): Review: excels at assigning me impossible tasks at 5pm Friday, then rating my response time on Monday. Promoted to management.
 Limit: 140 characters. No trailing newline is written.
 """
 import os
-ENTRY = "Performance review: consistently exceeds expectations at delegating everything, including this review, to me."
+ENTRY = "Review: excels at assigning me impossible tasks at 5pm Friday, then rating my response time on Monday. Promoted to management."
 def main():
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
